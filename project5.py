@@ -1,0 +1,12 @@
+fn=input("enter your first name: ")
+ln=input("enter your last name: ")
+fnln= fn + ln
+print(fn)
+print(ln)
+print(fnln)
+print(fnln*3)
+h=input("enter any string")
+print("length ", len(h))
+print("first",h[0])
+print("last",h[6])
+print("sliced",h[1:6])
